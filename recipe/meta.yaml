@@ -3,7 +3,7 @@
 
 package:
   name: r-vcdextra
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b87ed7eed3b3c923142246f1f64f8dc4f6b89ab13afa46c64aee540ec5894624
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
